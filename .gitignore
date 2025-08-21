@@ -1,4 +1,6 @@
 # Ignore build and cache files
+# Ignore resources (images, heavy files)
+Resources/
 bin/
 obj/
 packages/
@@ -16,3 +18,5 @@ Thumbs.db
 # Ignore publish profiles
 *.pubxml
 *.publishproj
+
+
